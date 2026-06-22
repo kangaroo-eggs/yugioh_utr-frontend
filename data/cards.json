@@ -1,0 +1,1716 @@
+[
+  {
+    "series": "第二期",
+    "sets": [
+      {
+        "setName": "Thousand Eyes Bible  千眼の魔術書",
+        "releaseDate": "2000/12/14",
+        "cards": [
+          {
+            "id": "TB-34",
+            "name": "サウザンド・アイズ・サクリファイス"
+          }
+        ]
+      },
+      {
+        "setName": "Spell of Mask  仮面の呪縛",
+        "releaseDate": "2001/4/19",
+        "cards": [
+          {
+            "id": "SM-00",
+            "name": "仮面魔獣マスクド・ヘルレイザー"
+          },
+          {
+            "id": "SM-51",
+            "name": "青眼の白龍"
+          }
+        ]
+      },
+      {
+        "setName": "Labyrinth of Nightmare  悪夢の迷宮",
+        "releaseDate": "2001/7/12",
+        "cards": [
+          {
+            "id": "LN-14",
+            "name": "ダーク・ネクロフィア"
+          },
+          {
+            "id": "LN-53",
+            "name": "ブラック・マジシャン"
+          }
+        ]
+      },
+      {
+        "setName": "Struggle of Chaos  闇を制する者",
+        "releaseDate": "2001/9/20",
+        "cards": [
+          {
+            "id": "SC-51",
+            "name": "デーモンの召喚"
+          }
+        ]
+      },
+      {
+        "setName": "Mythological Age  蘇りし魂",
+        "releaseDate": "2001/11/29",
+        "cards": [
+          {
+            "id": "MA-52",
+            "name": "ブラック・デーモンズ・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "Pharaonic Guardian  王家の守護者",
+        "releaseDate": "2002/3/21",
+        "cards": [
+          {
+            "id": "PH-00",
+            "name": "不死王リッチー"
+          },
+          {
+            "id": "PH-52",
+            "name": "暗黒騎士ガイア"
+          }
+        ]
+      },
+      {
+        "setName": "Booster Chronicle",
+        "releaseDate": "2001/8/30",
+        "cards": [
+          {
+            "id": "BC-34",
+            "name": "ヂェミナイ・エルフ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第三期",
+    "sets": [
+      {
+        "setName": "新たなる支配者",
+        "releaseDate": "2002/5/16",
+        "cards": [
+          {
+            "id": "301-051",
+            "name": "溶岩魔神ラヴァ・ゴーレム"
+          },
+          {
+            "id": "301-052",
+            "name": "バイサー・ショック"
+          },
+          {
+            "id": "301-056",
+            "name": "真紅眼の黒竜"
+          }
+        ]
+      },
+      {
+        "setName": "ユニオンの降臨",
+        "releaseDate": "2002/7/18",
+        "cards": [
+          {
+            "id": "302-051",
+            "name": "XY－ドラゴン・キャノン"
+          },
+          {
+            "id": "302-052",
+            "name": "XYZ－ドラゴン・キャノン"
+          },
+          {
+            "id": "302-055",
+            "name": "リボルバー・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "黒魔導の覇者",
+        "releaseDate": "2002/9/19",
+        "cards": [
+          {
+            "id": "303-051",
+            "name": "超魔導剣士－ブラック・パラディン"
+          },
+          {
+            "id": "303-054",
+            "name": "バスター・ブレイダー"
+          }
+        ]
+      },
+      {
+        "setName": "ガーディアンの力",
+        "releaseDate": "2002/11/21",
+        "cards": [
+          {
+            "id": "304-051",
+            "name": "カイザー・グライダー"
+          },
+          {
+            "id": "304-054",
+            "name": "カオス・ソルジャー"
+          }
+        ]
+      },
+      {
+        "setName": "闇魔界の脅威",
+        "releaseDate": "2003/2/20",
+        "cards": [
+          {
+            "id": "305-019",
+            "name": "ジェノサイドキングデーモン"
+          },
+          {
+            "id": "305-053",
+            "name": "暗黒魔族ギルファー・デーモン"
+          }
+        ]
+      },
+      {
+        "setName": "混沌を制す者",
+        "releaseDate": "2003/4/24",
+        "cards": [
+          {
+            "id": "306-025",
+            "name": "カオス・ソルジャー －開闢の使者－"
+          },
+          {
+            "id": "306-057",
+            "name": "マジシャン・オブ・ブラックカオス"
+          }
+        ]
+      },
+      {
+        "setName": "暗黒の侵略者",
+        "releaseDate": "2003/7/17",
+        "cards": [
+          {
+            "id": "307-010",
+            "name": "混沌の黒魔術師"
+          },
+          {
+            "id": "307-057",
+            "name": "封印されしエクゾディア"
+          }
+        ]
+      },
+      {
+        "setName": "天空の聖域",
+        "releaseDate": "2003/11/20",
+        "cards": [
+          {
+            "id": "308-034",
+            "name": "大天使ゼラート"
+          },
+          {
+            "id": "308-057",
+            "name": "人造人間－サイコ・ショッカー"
+          }
+        ]
+      },
+      {
+        "setName": "ファラオの遺産",
+        "releaseDate": "2004/2/26",
+        "cards": [
+          {
+            "id": "309-007",
+            "name": "スピリッツ・オブ・ファラオ"
+          },
+          {
+            "id": "309-057",
+            "name": "竜騎士ガイア"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST LEGACY Volume.1",
+        "releaseDate": "2002/6/20",
+        "cards": [
+          {
+            "id": "DL1-000",
+            "name": "黒衣の大賢者"
+          },
+          {
+            "id": "DL1-136",
+            "name": "ビッグ・シールド・ガードナー"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST LEGACY Volume.2",
+        "releaseDate": "2002/8/22",
+        "cards": [
+          {
+            "id": "DL2-000",
+            "name": "処刑人－マキュラ"
+          },
+          {
+            "id": "DL2-136",
+            "name": "エクスチェンジ"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST LEGACY Volume.3",
+        "releaseDate": "2002/12/12",
+        "cards": [
+          {
+            "id": "DL3-136",
+            "name": "ブレイドナイト"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST LEGACY Volume.4",
+        "releaseDate": "2003/1/23",
+        "cards": [
+          {
+            "id": "DL4-136",
+            "name": "インセクト女王"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST LEGACY Volume.5",
+        "releaseDate": "2003/4/24",
+        "cards": [
+          {
+            "id": "DL5-136",
+            "name": "究極完全態・グレート・モス"
+          }
+        ]
+      },
+      {
+        "setName": "ストラクチャーデッキ   デラックスセット",
+        "releaseDate": "2003/12/11",
+        "cards": [
+          {
+            "id": "SDX-001",
+            "name": "青眼の究極竜"
+          }
+        ]
+      },
+      {
+        "setName": "BOOSTER PACK COLLECTORS TIN 2004",
+        "releaseDate": "2004/1/22",
+        "cards": [
+          {
+            "id": "BPT-J02",
+            "name": "混沌帝龍 －終焉の使者－"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第四期",
+    "sets": [
+      {
+        "setName": "SOUL OF THE DUELIST",
+        "cards": [
+          {
+            "id": "SOD-JP007",
+            "name": "ホルスの黒炎竜 LV6"
+          },
+          {
+            "id": "SOD-JP008",
+            "name": "ホルスの黒炎竜 LV8"
+          },
+          {
+            "id": "SOD-JP012",
+            "name": "ミスティック・ソードマン LV4"
+          },
+          {
+            "id": "SOD-JP015",
+            "name": "アームド・ドラゴン LV7"
+          },
+          {
+            "id": "SOD-JP022",
+            "name": "氷帝メビウス"
+          },
+          {
+            "id": "SOD-JP033",
+            "name": "月の女戦士"
+          },
+          {
+            "id": "SOD-JP042",
+            "name": "黒炎弾"
+          },
+          {
+            "id": "SOD-JP043",
+            "name": "エクトプラズマー"
+          },
+          {
+            "id": "SOD-JP055",
+            "name": "グリード"
+          },
+          {
+            "id": "SOD-JP057",
+            "name": "無効"
+          },
+          {
+            "id": "SOD-JP060",
+            "name": "ホーリーライフバリアー"
+          }
+        ]
+      },
+      {
+        "setName": "RISE OF DESTINY",
+        "cards": [
+          {
+            "id": "RDS-JP005",
+            "name": "創世神"
+          },
+          {
+            "id": "RDS-JP008",
+            "name": "ミスティック・ソードマン LV6"
+          },
+          {
+            "id": "RDS-JP009",
+            "name": "サイレント・ソードマン LV3"
+          },
+          {
+            "id": "RDS-JP012",
+            "name": "パーフェクト機械王"
+          },
+          {
+            "id": "RDS-JP021",
+            "name": "炎帝テスタロス"
+          },
+          {
+            "id": "RDS-JP030",
+            "name": "巨大戦艦 ビッグ・コア"
+          },
+          {
+            "id": "RDS-JP039",
+            "name": "トライアングル・X・スパーク"
+          },
+          {
+            "id": "RDS-JP045",
+            "name": "死者転生"
+          },
+          {
+            "id": "RDS-JP049",
+            "name": "断頭台の惨劇"
+          },
+          {
+            "id": "RDS-JP050",
+            "name": "天罰"
+          },
+          {
+            "id": "RDS-JP057",
+            "name": "ピケルの魔法陣"
+          }
+        ]
+      },
+      {
+        "setName": "FLAMING ETERNITY",
+        "cards": [
+          {
+            "id": "FET-JP005",
+            "name": "ネフティスの鳳凰神"
+          },
+          {
+            "id": "FET-JP008",
+            "name": "サイレント・ソードマン LV5"
+          },
+          {
+            "id": "FET-JP009",
+            "name": "地帝グランマーグ"
+          },
+          {
+            "id": "FET-JP014",
+            "name": "百獣王 ベヒーモス"
+          },
+          {
+            "id": "FET-JP020",
+            "name": "ブラッド・マジシャン－煉獄の魔術師－"
+          },
+          {
+            "id": "FET-JP022",
+            "name": "剣聖－ネイキッド・ギア・フリード"
+          },
+          {
+            "id": "FET-JP035",
+            "name": "ガトリング・ドラゴン"
+          },
+          {
+            "id": "FET-JP036",
+            "name": "竜魔人 キングドラグーン"
+          },
+          {
+            "id": "FET-JP037",
+            "name": "鳳凰神の羽根"
+          },
+          {
+            "id": "FET-JP040",
+            "name": "ライトニング・ボルテックス"
+          },
+          {
+            "id": "FET-JP058",
+            "name": "魔のデッキ破壊ウイルス"
+          }
+        ]
+      },
+      {
+        "setName": "THE LOST MILLENNIUM",
+        "cards": [
+          {
+            "id": "TLM-JP005",
+            "name": "ハネクリボー"
+          },
+          {
+            "id": "TLM-JP006",
+            "name": "古代の機械巨人"
+          },
+          {
+            "id": "TLM-JP010",
+            "name": "アルティメット・インセクト LV7"
+          },
+          {
+            "id": "TLM-JP012",
+            "name": "ヒエラコスフィンクス"
+          },
+          {
+            "id": "TLM-JP015",
+            "name": "メガロック・ドラゴン"
+          },
+          {
+            "id": "TLM-JP020",
+            "name": "マスターモンク"
+          },
+          {
+            "id": "TLM-JP033",
+            "name": "大邪神 レシェフ"
+          },
+          {
+            "id": "TLM-JP035",
+            "name": "E・HERO フレイム・ウィングマン"
+          },
+          {
+            "id": "TLM-JP036",
+            "name": "E・HERO サンダー・ジャイアント"
+          },
+          {
+            "id": "TLM-JP037",
+            "name": "天よりの宝札"
+          },
+          {
+            "id": "TLM-JP038",
+            "name": "洗脳－ブレインコントロール"
+          }
+        ]
+      },
+      {
+        "setName": "CYBERNETIC REVOLUTION",
+        "cards": [
+          {
+            "id": "CRV-JP005",
+            "name": "ハネクリボー LV10"
+          },
+          {
+            "id": "CRV-JP010",
+            "name": "ユーフォロイド"
+          },
+          {
+            "id": "CRV-JP015",
+            "name": "サイバー・ドラゴン"
+          },
+          {
+            "id": "CRV-JP016",
+            "name": "サイバネティック・マジシャン"
+          },
+          {
+            "id": "CRV-JP020",
+            "name": "ゴブリンエリート部隊"
+          },
+          {
+            "id": "CRV-JP021",
+            "name": "巨大戦艦 クリスタル・コア"
+          },
+          {
+            "id": "CRV-JP034",
+            "name": "ユーフォロイド・ファイター"
+          },
+          {
+            "id": "CRV-JP035",
+            "name": "サイバー・ツイン・ドラゴン"
+          },
+          {
+            "id": "CRV-JP036",
+            "name": "サイバー・エンド・ドラゴン"
+          },
+          {
+            "id": "CRV-JP037",
+            "name": "パワー・ボンド"
+          },
+          {
+            "id": "CRV-JP048",
+            "name": "摩天楼 －スカイスクレイパー－"
+          }
+        ]
+      },
+      {
+        "setName": "ELEMENTAL ENERGY",
+        "cards": [
+          {
+            "id": "EEN-JP007",
+            "name": "E・HERO エッジマン"
+          },
+          {
+            "id": "EEN-JP015",
+            "name": "ウォーター・ドラゴン"
+          },
+          {
+            "id": "EEN-JP017",
+            "name": "巨大戦艦 テトラン"
+          },
+          {
+            "id": "EEN-JP024",
+            "name": "暗黒界の武神 ゴルド"
+          },
+          {
+            "id": "EEN-JP031",
+            "name": "VWXYZ－ドラゴン・カタパルトキャノン"
+          },
+          {
+            "id": "EEN-JP032",
+            "name": "サイバー・ブレイダー"
+          },
+          {
+            "id": "EEN-JP033",
+            "name": "E・HERO ランパートガンナー"
+          },
+          {
+            "id": "EEN-JP034",
+            "name": "E・HERO テンペスター"
+          },
+          {
+            "id": "EEN-JP035",
+            "name": "E・HERO ワイルドジャギーマン"
+          },
+          {
+            "id": "EEN-JP036",
+            "name": "E・HERO シャイニング・フレア・ウィングマン"
+          },
+          {
+            "id": "EEN-JP037",
+            "name": "貪欲な壺"
+          }
+        ]
+      },
+      {
+        "setName": "SHADOW OF INFINITY",
+        "cards": [
+          {
+            "id": "SOI-JP001",
+            "name": "神炎皇ウリア"
+          },
+          {
+            "id": "SOI-JP002",
+            "name": "降雷皇ハモン"
+          },
+          {
+            "id": "SOI-JP003",
+            "name": "幻魔皇ラビエル"
+          },
+          {
+            "id": "SOI-JP006",
+            "name": "サイバー・バリア・ドラゴン"
+          },
+          {
+            "id": "SOI-JP007",
+            "name": "サイバー・レーザー・ドラゴン"
+          },
+          {
+            "id": "SOI-JP013",
+            "name": "巨大戦艦 カバード・コア"
+          },
+          {
+            "id": "SOI-JP033",
+            "name": "神竜－エクセリオン"
+          },
+          {
+            "id": "SOI-JP034",
+            "name": "破滅の女神ルイン"
+          },
+          {
+            "id": "SOI-JP035",
+            "name": "終焉の王デミス"
+          },
+          {
+            "id": "SOI-JP047",
+            "name": "古代の機械城"
+          },
+          {
+            "id": "SOI-JP052",
+            "name": "ダメージ・コンデンサー"
+          }
+        ]
+      },
+      {
+        "setName": "ENEMY OF JUSTICE",
+        "cards": [
+          {
+            "id": "EOJ-JP004",
+            "name": "D-HERO ドレッドガイ"
+          },
+          {
+            "id": "EOJ-JP007",
+            "name": "サイバー・プリマ"
+          },
+          {
+            "id": "EOJ-JP009",
+            "name": "サイバー・フェニックス"
+          },
+          {
+            "id": "EOJ-JP011",
+            "name": "ビクトリー・バイパー XX03"
+          },
+          {
+            "id": "EOJ-JP016",
+            "name": "光神機－轟龍"
+          },
+          {
+            "id": "EOJ-JP023",
+            "name": "裁きを下す者－ボルテニス"
+          },
+          {
+            "id": "EOJ-JP031",
+            "name": "超電磁稼動ボルテック・ドラゴン"
+          },
+          {
+            "id": "EOJ-JP032",
+            "name": "E・HERO フェニックスガイ"
+          },
+          {
+            "id": "EOJ-JP033",
+            "name": "E・HERO シャイニング・フェニックスガイ"
+          },
+          {
+            "id": "EOJ-JP035",
+            "name": "E・HERO ワイルド・ウィングマン"
+          },
+          {
+            "id": "EOJ-JP048",
+            "name": "幽獄の時計塔"
+          }
+        ]
+      },
+      {
+        "setName": "ストラクチャーデッキ   デラックスセット   Volume.2",
+        "cards": [
+          {
+            "id": "SDX-JP002",
+            "name": "ヴィクトリー・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "BOOSTER PACK COLLECTORS TIN 2005",
+        "cards": [
+          {
+            "id": "BPT-JP003",
+            "name": "エンド・オブ・アヌビス"
+          }
+        ]
+      },
+      {
+        "setName": "BOOSTER PACK COLLECTORS TIN 2006",
+        "cards": [
+          {
+            "id": "BPT-JP004",
+            "name": "E・HERO スチーム・ヒーラー"
+          }
+        ]
+      },
+      {
+        "setName": "遊戯王 ワールドチャンピオンシップ2006セット",
+        "cards": [
+          {
+            "id": "W6S-JP001",
+            "name": "真紅眼の闇竜"
+          },
+          {
+            "id": "W6S-JP002",
+            "name": "ヴァンパイアジェネシス"
+          },
+          {
+            "id": "W6S-JP003",
+            "name": "ヘルフレイムエンペラー"
+          },
+          {
+            "id": "W6S-JP004",
+            "name": "海竜神－ネオダイダロス"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第五期",
+    "sets": [
+      {
+        "setName": "POWER OF THE DUELIST",
+        "cards": [
+          {
+            "id": "POTD-JP003",
+            "name": "N・アクア・ドルフィン"
+          },
+          {
+            "id": "POTD-JP004",
+            "name": "N・フレア・スカラベ"
+          },
+          {
+            "id": "POTD-JP005",
+            "name": "N・ブラック・パンサー"
+          },
+          {
+            "id": "POTD-JP012",
+            "name": "D-HERO ダブルガイ"
+          },
+          {
+            "id": "POTD-JP014",
+            "name": "D-HERO ドグマガイ"
+          },
+          {
+            "id": "POTD-JP020",
+            "name": "究極恐獣"
+          },
+          {
+            "id": "POTD-JP031",
+            "name": "E・HERO アクア・ネオス"
+          },
+          {
+            "id": "POTD-JP032",
+            "name": "E・HERO フレア・ネオス"
+          },
+          {
+            "id": "POTD-JP033",
+            "name": "E・HERO ブラック・ネオス"
+          },
+          {
+            "id": "POTD-JP034",
+            "name": "キメラテック・オーバー・ドラゴン"
+          },
+          {
+            "id": "POTD-JP036",
+            "name": "スーパービークロイド－ジャンボドリル"
+          }
+        ]
+      },
+      {
+        "setName": "CYBERDARK IMPACT",
+        "cards": [
+          {
+            "id": "CDIP-JP001",
+            "name": "サイバー・ダーク・ホーン"
+          },
+          {
+            "id": "CDIP-JP002",
+            "name": "サイバー・ダーク・エッジ"
+          },
+          {
+            "id": "CDIP-JP003",
+            "name": "サイバー・ダーク・キール"
+          },
+          {
+            "id": "CDIP-JP005",
+            "name": "サイバー・エスパー"
+          },
+          {
+            "id": "CDIP-JP008",
+            "name": "魅惑の女王 LV7"
+          },
+          {
+            "id": "CDIP-JP011",
+            "name": "漆黒の魔王 LV8"
+          },
+          {
+            "id": "CDIP-JP032",
+            "name": "ストーム・シューター"
+          },
+          {
+            "id": "CDIP-JP035",
+            "name": "鎧黒竜－サイバー・ダーク・ドラゴン"
+          },
+          {
+            "id": "CDIP-JP036",
+            "name": "サイバー・オーガ・２"
+          },
+          {
+            "id": "CDIP-JP056",
+            "name": "トロイボム"
+          },
+          {
+            "id": "CDIP-JP058",
+            "name": "サイバー・シャドー・ガードナー"
+          }
+        ]
+      },
+      {
+        "setName": "STRIKE OF NEOS",
+        "cards": [
+          {
+            "id": "STON-JP001",
+            "name": "ジェネティック・ワーウルフ"
+          },
+          {
+            "id": "STON-JP004",
+            "name": "N・エア・ハミングバード"
+          },
+          {
+            "id": "STON-JP013",
+            "name": "大将軍 紫炎"
+          },
+          {
+            "id": "STON-JP017",
+            "name": "暗黒界の魔神 レイン"
+          },
+          {
+            "id": "STON-JP034",
+            "name": "E・HERO エアー・ネオス"
+          },
+          {
+            "id": "STON-JP035",
+            "name": "E・HERO グラン・ネオス"
+          },
+          {
+            "id": "STON-JP036",
+            "name": "E・HERO グロー・ネオス"
+          },
+          {
+            "id": "STON-JP038",
+            "name": "暗黒界の取引"
+          },
+          {
+            "id": "STON-JP046",
+            "name": "カードトレーダー"
+          },
+          {
+            "id": "STON-JP048",
+            "name": "摩天楼２－ヒーローシティ"
+          },
+          {
+            "id": "STON-JP057",
+            "name": "正統なる血統"
+          }
+        ]
+      },
+      {
+        "setName": "FORCE OF THE BREAKER",
+        "cards": [
+          {
+            "id": "FOTB-JP007",
+            "name": "宝玉獣 サファイア・ペガサス"
+          },
+          {
+            "id": "FOTB-JP008",
+            "name": "ヴォルカニック・デビル"
+          },
+          {
+            "id": "FOTB-JP014",
+            "name": "E・HERO キャプテン・ゴールド"
+          },
+          {
+            "id": "FOTB-JP021",
+            "name": "天魔神 エンライズ"
+          },
+          {
+            "id": "FOTB-JP022",
+            "name": "天魔神 ノーレラス"
+          },
+          {
+            "id": "FOTB-JP023",
+            "name": "天魔神 インヴィシル"
+          },
+          {
+            "id": "FOTB-JP026",
+            "name": "風帝ライザー"
+          },
+          {
+            "id": "FOTB-JP031",
+            "name": "ファイヤー・ソウル"
+          },
+          {
+            "id": "FOTB-JP033",
+            "name": "レア・ヴァリュー"
+          },
+          {
+            "id": "FOTB-JP041",
+            "name": "ブレイズ・キャノン－トライデント"
+          },
+          {
+            "id": "FOTB-JP055",
+            "name": "閃光のバリア －シャイニング・フォース－"
+          }
+        ]
+      },
+      {
+        "setName": "TACTICAL EVOLUTION",
+        "cards": [
+          {
+            "id": "TAEV-JP006",
+            "name": "究極宝玉神 レインボー・ドラゴン"
+          },
+          {
+            "id": "TAEV-JP013",
+            "name": "毒蛇神ヴェノミナーガ"
+          },
+          {
+            "id": "TAEV-JP019",
+            "name": "ヘルカイザー・ドラゴン"
+          },
+          {
+            "id": "TAEV-JP043",
+            "name": "E・HERO マグマ・ネオス"
+          },
+          {
+            "id": "TAEV-JP063",
+            "name": "異次元トンネル－ミラーゲート－"
+          }
+        ]
+      },
+      {
+        "setName": "GLADIATOR'S ASSAULT",
+        "cards": [
+          {
+            "id": "GLAS-JP005",
+            "name": "雲魔物－アイ・オブ・ザ・タイフーン"
+          },
+          {
+            "id": "GLAS-JP017",
+            "name": "剣闘獣アレクサンデル"
+          },
+          {
+            "id": "GLAS-JP036",
+            "name": "E・HERO カオス・ネオス"
+          },
+          {
+            "id": "GLAS-JP038",
+            "name": "E-HERO インフェルノ・ウィング"
+          },
+          {
+            "id": "GLAS-JP044",
+            "name": "剣闘獣ヘラクレイノス"
+          }
+        ]
+      },
+      {
+        "setName": "PHANTOM DARKNESS",
+        "cards": [
+          {
+            "id": "PTDN-JP003",
+            "name": "究極宝玉神 レインボー・ダーク・ドラゴン"
+          },
+          {
+            "id": "PTDN-JP008",
+            "name": "ユベル－Das Extremer Traurig Drachen"
+          },
+          {
+            "id": "PTDN-JP016",
+            "name": "ダーク・ホルス・ドラゴン"
+          },
+          {
+            "id": "PTDN-JP043",
+            "name": "E・HERO ストーム・ネオス"
+          },
+          {
+            "id": "PTDN-JP044",
+            "name": "レインボー・ネオス"
+          }
+        ]
+      },
+      {
+        "setName": "LIGHT OF DESTRUCTION",
+        "cards": [
+          {
+            "id": "LODT-JP001",
+            "name": "オネスト"
+          },
+          {
+            "id": "LODT-JP017",
+            "name": "アルカナフォースEX－THE DARK RULER"
+          },
+          {
+            "id": "LODT-JP026",
+            "name": "裁きの龍"
+          },
+          {
+            "id": "LODT-JP042",
+            "name": "Dragoon D-END"
+          },
+          {
+            "id": "LODT-JP043",
+            "name": "古代の機械究極巨人"
+          }
+        ]
+      },
+      {
+        "setName": "ストラクチャーデッキ 恐竜の鼓動  スペシャルセット",
+        "cards": [
+          {
+            "id": "SD09-JPS01",
+            "name": "超伝導恐獣"
+          }
+        ]
+      },
+      {
+        "setName": "ストラクチャーデッキ 機械の叛乱  スペシャルセット",
+        "cards": [
+          {
+            "id": "SD10-JPS01",
+            "name": "古代の機械巨竜"
+          }
+        ]
+      },
+      {
+        "setName": "ストラクチャーデッキ 閃光の波動  スペシャルセット",
+        "cards": [
+          {
+            "id": "SD11-JPS01",
+            "name": "天空勇士ネオパーシアス"
+          }
+        ]
+      },
+      {
+        "setName": "BOOSTER PACK COLLECTORS TIN 2007",
+        "cards": [
+          {
+            "id": "BPCT-JP005",
+            "name": "F・G・D"
+          }
+        ]
+      },
+      {
+        "setName": "DUELIST PACK COLLECTION",
+        "cards": [
+          {
+            "id": "DPC1-JP001",
+            "name": "ユベル"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第六期",
+    "sets": [
+      {
+        "setName": "THE DUELIST GENESIS",
+        "cards": [
+          {
+            "id": "TDGS-JP039",
+            "name": "ニトロ・ウォリアー"
+          },
+          {
+            "id": "TDGS-JP040",
+            "name": "スターダスト・ドラゴン"
+          },
+          {
+            "id": "TDGS-JP041",
+            "name": "レッド・デーモンズ・ドラゴン"
+          },
+          {
+            "id": "TDGS-JP042",
+            "name": "ゴヨウ・ガーディアン"
+          },
+          {
+            "id": "TDGS-JP044",
+            "name": "メンタルスフィア・デーモン"
+          }
+        ]
+      },
+      {
+        "setName": "CROSSROADS OF CHAOS",
+        "cards": [
+          {
+            "id": "CSOC-JP038",
+            "name": "ターボ・ウォリアー"
+          },
+          {
+            "id": "CSOC-JP039",
+            "name": "ブラック・ローズ・ドラゴン"
+          },
+          {
+            "id": "CSOC-JP043",
+            "name": "デスカイザー・ドラゴン"
+          },
+          {
+            "id": "CSOC-JP044",
+            "name": "蘇りし魔王 ハ・デス"
+          },
+          {
+            "id": "CSOC-JP065",
+            "name": "緊急同調"
+          }
+        ]
+      },
+      {
+        "setName": "CRIMSON CRISIS",
+        "cards": [
+          {
+            "id": "CRMS-JP004",
+            "name": "レッド・デーモンズ・ドラゴン／バスター"
+          },
+          {
+            "id": "CRMS-JP019",
+            "name": "デスカイザー・ドラゴン／バスター"
+          },
+          {
+            "id": "CRMS-JP020",
+            "name": "ハイパーサイコガンナー／バスター"
+          },
+          {
+            "id": "CRMS-JP021",
+            "name": "アーカナイト・マジシャン／バスター"
+          },
+          {
+            "id": "CRMS-JP041",
+            "name": "BF－アーマード・ウィング"
+          }
+        ]
+      },
+      {
+        "setName": "RAGING BATTLE",
+        "cards": [
+          {
+            "id": "RGBT-JP019",
+            "name": "地縛神 Aslla piscu"
+          },
+          {
+            "id": "RGBT-JP020",
+            "name": "地縛神 Ccapac Apu"
+          },
+          {
+            "id": "RGBT-JP040",
+            "name": "エクスプロード・ウィング・ドラゴン"
+          },
+          {
+            "id": "RGBT-JP042",
+            "name": "パワー・ツール・ドラゴン"
+          },
+          {
+            "id": "RGBT-JP043",
+            "name": "トライデント・ドラギオン"
+          }
+        ]
+      },
+      {
+        "setName": "ANCIENT PROPHECY",
+        "cards": [
+          {
+            "id": "ANPR-JP016",
+            "name": "地縛神 Cusillu"
+          },
+          {
+            "id": "ANPR-JP017",
+            "name": "地縛神 Chacu Challhua"
+          },
+          {
+            "id": "ANPR-JP040",
+            "name": "エンシェント・フェアリー・ドラゴン"
+          },
+          {
+            "id": "ANPR-JP042",
+            "name": "アンデット・スカル・デーモン"
+          },
+          {
+            "id": "ANPR-JP044",
+            "name": "XX－セイバー ガトムズ"
+          }
+        ]
+      },
+      {
+        "setName": "STARDUST OVERDRIVE",
+        "cards": [
+          {
+            "id": "SOVR-JP024",
+            "name": "地縛神 Ccarayhua"
+          },
+          {
+            "id": "SOVR-JP025",
+            "name": "地縛神 Uru"
+          },
+          {
+            "id": "SOVR-JP026",
+            "name": "地縛神 Wiraqocha Rasca"
+          },
+          {
+            "id": "SOVR-JP040",
+            "name": "セイヴァー・スター・ドラゴン"
+          },
+          {
+            "id": "SOVR-JP041",
+            "name": "BF－孤高のシルバー・ウィンド"
+          }
+        ]
+      },
+      {
+        "setName": "ABSOLUTE POWERFORCE",
+        "cards": [
+          {
+            "id": "ABPF-JP040",
+            "name": "セイヴァー・デモン・ドラゴン"
+          },
+          {
+            "id": "ABPF-JP041",
+            "name": "ドリル・ウォリアー"
+          },
+          {
+            "id": "ABPF-JP042",
+            "name": "太陽龍インティ"
+          },
+          {
+            "id": "ABPF-JP043",
+            "name": "月影龍クイラ"
+          },
+          {
+            "id": "ABPF-JP044",
+            "name": "XX－セイバー ヒュンレイ"
+          }
+        ]
+      },
+      {
+        "setName": "THE SHINING DARKNESS",
+        "cards": [
+          {
+            "id": "TSHD-JP040",
+            "name": "ブラックフェザー・ドラゴン"
+          },
+          {
+            "id": "TSHD-JP041",
+            "name": "デーモン・カオス・キング"
+          },
+          {
+            "id": "TSHD-JP042",
+            "name": "インフェルニティ・デス・ドラゴン"
+          },
+          {
+            "id": "TSHD-JP043",
+            "name": "スプレンディッド・ローズ"
+          },
+          {
+            "id": "TSHD-JP044",
+            "name": "カオス・ゴッデス－混沌の女神－"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第七期",
+    "sets": [
+      {
+        "setName": "DUELIST REVOLUTION",
+        "cards": [
+          {
+            "id": "DREV-JP038",
+            "name": "波動竜騎士 ドラゴエクィテス"
+          },
+          {
+            "id": "DREV-JP041",
+            "name": "ボルテック・バイコーン"
+          },
+          {
+            "id": "DREV-JP042",
+            "name": "ライトニング・トライコーン"
+          },
+          {
+            "id": "DREV-JP043",
+            "name": "スクラップ・ドラゴン"
+          },
+          {
+            "id": "DREV-JP044",
+            "name": "エレキマイラ"
+          }
+        ]
+      },
+      {
+        "setName": "STARSTRIKE BLAST",
+        "cards": [
+          {
+            "id": "STBL-JP038",
+            "name": "覇魔導士アーカナイト・マジシャン"
+          },
+          {
+            "id": "STBL-JP040",
+            "name": "シューティング・スター・ドラゴン"
+          },
+          {
+            "id": "STBL-JP042",
+            "name": "スカーレッド・ノヴァ・ドラゴン"
+          },
+          {
+            "id": "STBL-JP043",
+            "name": "カラクリ将軍 無零"
+          },
+          {
+            "id": "STBL-JP044",
+            "name": "スクラップ・ツイン・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "STORM OF RAGNAROK",
+        "cards": [
+          {
+            "id": "STOR-JP038",
+            "name": "極神皇トール"
+          },
+          {
+            "id": "STOR-JP039",
+            "name": "極神皇ロキ"
+          },
+          {
+            "id": "STOR-JP040",
+            "name": "極神聖帝オーディン"
+          },
+          {
+            "id": "STOR-JP042",
+            "name": "カラクリ大将軍 無零怒"
+          },
+          {
+            "id": "STOR-JP043",
+            "name": "アトミック・スクラップ・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "EXTREME VICTORY",
+        "cards": [
+          {
+            "id": "EXVC-JP037",
+            "name": "ジャンク・バーサーカー"
+          },
+          {
+            "id": "EXVC-JP038",
+            "name": "ライフ・ストリーム・ドラゴン"
+          },
+          {
+            "id": "EXVC-JP042",
+            "name": "TG ブレード・ガンナー"
+          },
+          {
+            "id": "EXVC-JP043",
+            "name": "TG ハルバード・キャノン"
+          },
+          {
+            "id": "EXVC-JP044",
+            "name": "メンタルオーバー・デーモン"
+          }
+        ]
+      },
+      {
+        "setName": "GENERATION FORCE",
+        "cards": [
+          {
+            "id": "GENF-JP039",
+            "name": "No.17 リバイス・ドラゴン"
+          },
+          {
+            "id": "GENF-JP040",
+            "name": "潜航母艦エアロ・シャーク"
+          },
+          {
+            "id": "GENF-JP041",
+            "name": "No.34 電算機獣テラ・バイト"
+          },
+          {
+            "id": "GENF-JP043",
+            "name": "虚空海竜リヴァイエール"
+          },
+          {
+            "id": "GENF-JP044",
+            "name": "始祖の守護者ティラス"
+          }
+        ]
+      },
+      {
+        "setName": "PHOTON SHOCKWAVE",
+        "cards": [
+          {
+            "id": "PHSW-JP011",
+            "name": "銀河眼の光子竜"
+          },
+          {
+            "id": "PHSW-JP041",
+            "name": "No.10 白輝士イルミネーター"
+          },
+          {
+            "id": "PHSW-JP042",
+            "name": "No.20 蟻岩土ブリリアント"
+          },
+          {
+            "id": "PHSW-JP043",
+            "name": "エヴォルカイザー・ラギア"
+          },
+          {
+            "id": "PHSW-JP044",
+            "name": "サンダーエンド・ドラゴン"
+          }
+        ]
+      },
+      {
+        "setName": "ORDER OF CHAOS",
+        "cards": [
+          {
+            "id": "ORCS-JP040",
+            "name": "CNo.39 希望皇ホープレイ"
+          },
+          {
+            "id": "ORCS-JP042",
+            "name": "No.12 機甲忍者クリムゾン・シャドー"
+          },
+          {
+            "id": "ORCS-JP043",
+            "name": "No.96 ブラック・ミスト"
+          },
+          {
+            "id": "ORCS-JP045",
+            "name": "エヴォルカイザー・ソルデ"
+          },
+          {
+            "id": "ORCS-JP046",
+            "name": "甲虫装機 エクサビートル"
+          }
+        ]
+      },
+      {
+        "setName": "GALACTIC OVERLORD",
+        "cards": [
+          {
+            "id": "GAOV-JP041",
+            "name": "超銀河眼の光子龍"
+          },
+          {
+            "id": "GAOV-JP042",
+            "name": "No.32 海咬龍シャーク・ドレイク"
+          },
+          {
+            "id": "GAOV-JP045",
+            "name": "No.25 重装光学撮影機フォーカス・フォース"
+          },
+          {
+            "id": "GAOV-JP048",
+            "name": "聖刻神龍－エネアード"
+          },
+          {
+            "id": "GAOV-JP050",
+            "name": "甲虫装機 エクサスタッグ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "series": "第八期",
+    "sets": [
+      {
+        "setName": "RETURN OF THE DUELIST",
+        "cards": [
+          {
+            "id": "REDU-JP041",
+            "name": "H－C エクスカリバー"
+          },
+          {
+            "id": "REDU-JP042",
+            "name": "先史遺産クリスタル・エイリアン"
+          },
+          {
+            "id": "REDU-JP043",
+            "name": "No.33 先史遺産－超兵器マシュ＝マック"
+          },
+          {
+            "id": "REDU-JP044",
+            "name": "超次元ロボ ギャラクシー・デストロイヤー"
+          },
+          {
+            "id": "REDU-JP045",
+            "name": "魔導法皇 ハイロン"
+          }
+        ]
+      },
+      {
+        "setName": "ABYSS RISING",
+        "cards": [
+          {
+            "id": "ABYR-JP039",
+            "name": "CNo.32 海咬龍シャーク・ドレイク・バイス"
+          },
+          {
+            "id": "ABYR-JP040",
+            "name": "隻眼のスキル・ゲイナー"
+          },
+          {
+            "id": "ABYR-JP044",
+            "name": "No.9 天蓋星ダイソン・スフィア"
+          },
+          {
+            "id": "ABYR-JP045",
+            "name": "No.8 紋章王ゲノム・ヘリター"
+          },
+          {
+            "id": "ABYR-JP046",
+            "name": "水精鱗－ガイオアビス"
+          }
+        ]
+      },
+      {
+        "setName": "COSMO BLAZER",
+        "cards": [
+          {
+            "id": "CBLZ-JP020",
+            "name": "オービタル 7"
+          },
+          {
+            "id": "CBLZ-JP045",
+            "name": "No.92 偽骸神龍 Heart－eartH Dragon"
+          },
+          {
+            "id": "CBLZ-JP046",
+            "name": "No.53 偽骸神 Heart－eartH"
+          },
+          {
+            "id": "CBLZ-JP047",
+            "name": "ZW－獣王獅子武装"
+          },
+          {
+            "id": "CBLZ-JP048",
+            "name": "魁炎星王－ソウコ"
+          }
+        ]
+      },
+      {
+        "setName": "LORD OF THE TACHYON GALAXY",
+        "cards": [
+          {
+            "id": "LTGY-JP044",
+            "name": "No.107 銀河眼の時空竜"
+          },
+          {
+            "id": "LTGY-JP051",
+            "name": "No.105 BK 流星のセスタス"
+          },
+          {
+            "id": "LTGY-JP052",
+            "name": "CNo.105 BK 彗星のカエストス"
+          },
+          {
+            "id": "LTGY-JP053",
+            "name": "幻獣機ドラゴサック"
+          },
+          {
+            "id": "LTGY-JP060",
+            "name": "RUM－バリアンズ・フォース"
+          }
+        ]
+      },
+      {
+        "setName": "JUDGMENT OF THE LIGHT",
+        "cards": [
+          {
+            "id": "JOTL-JP047",
+            "name": "星態龍"
+          },
+          {
+            "id": "JOTL-JP048",
+            "name": "CNo.39 希望皇ホープレイ・ヴィクトリー"
+          },
+          {
+            "id": "JOTL-JP056",
+            "name": "CNo.104 仮面魔踏士アンブラル"
+          },
+          {
+            "id": "JOTL-JP057",
+            "name": "武神帝－スサノヲ"
+          },
+          {
+            "id": "JOTL-JP059",
+            "name": "RUM－ヌメロン・フォース"
+          }
+        ]
+      },
+      {
+        "setName": "SHADOW SPECTERS",
+        "cards": [
+          {
+            "id": "SHSP-JP046",
+            "name": "CNo.96 ブラック・ストーム"
+          },
+          {
+            "id": "SHSP-JP050",
+            "name": "No.46 神影龍ドラッグルーオン"
+          },
+          {
+            "id": "SHSP-JP052",
+            "name": "ゴーストリック・アルカード"
+          },
+          {
+            "id": "SHSP-JP053",
+            "name": "武神帝－カグツチ"
+          },
+          {
+            "id": "SHSP-JP056",
+            "name": "神竜騎士フェルグラント"
+          }
+        ]
+      },
+      {
+        "setName": "LEGACY OF THE VALIANT",
+        "cards": [
+          {
+            "id": "LVAL-JP046",
+            "name": "CNo.101 S・H・Dark Knight"
+          },
+          {
+            "id": "LVAL-JP047",
+            "name": "No.101 S・H・Ark Knight"
+          },
+          {
+            "id": "LVAL-JP048",
+            "name": "No.39 希望皇ホープ・ルーツ"
+          },
+          {
+            "id": "LVAL-JP054",
+            "name": "武神帝－ツクヨミ"
+          },
+          {
+            "id": "LVAL-JP059",
+            "name": "RUM－アストラル・フォース"
+          }
+        ]
+      },
+      {
+        "setName": "PRIMAL ORIGIN",
+        "cards": [
+          {
+            "id": "PRIO-JP040",
+            "name": "No.62 銀河眼の光子竜皇"
+          },
+          {
+            "id": "PRIO-JP041",
+            "name": "CNo.107 超銀河眼の時空龍"
+          },
+          {
+            "id": "PRIO-JP044",
+            "name": "CNo.102 光堕天使ノーブル・デーモン"
+          },
+          {
+            "id": "PRIO-JP049",
+            "name": "アーティファクト－デュランダル"
+          },
+          {
+            "id": "PRIO-JP052",
+            "name": "武神姫－アマテラス"
+          },
+          {
+            "id": "PRIO-JP058",
+            "name": "RUM－七皇の剣"
+          }
+        ]
+      }
+    ]
+  }
+]
