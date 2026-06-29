@@ -508,8 +508,23 @@ function updatePriceButtonLabel() {
   }
 }
 
-// 載入價格資料（從後端 API 獲取）
+// 載入價格資料（優先從 Firebase RTDB，fallback 到後端 API）
 async function loadPrices() {
+  // 優先從 Firebase RTDB 讀取
+  try {
+    const snapshot = await db.ref('otachu_prices').once('value');
+    const data = snapshot.val();
+    if (data && data.items) {
+      priceDataCache = data;
+      priceDate = data.date;
+      renderPrices();
+      updatePriceButtonLabel();
+      return;
+    }
+  } catch (e) {
+    console.warn("Firebase 價格載入失敗，嘗試後端 API", e);
+  }
+  // Fallback: 從後端 API 獲取
   try {
     const resp = await fetch(`${API_BASE_URL}/prices`);
     if (resp.ok) {
@@ -520,18 +535,34 @@ async function loadPrices() {
       updatePriceButtonLabel();
     }
   } catch (e) {
-    console.warn("價格載入失敗", e);
+    console.warn("價格載入失敗（Firebase 與後端 API 均不可用）", e);
   }
 }
 
-// 載入匯率資訊
+// 載入匯率資訊（優先從 Firebase RTDB，fallback 到後端 API）
 async function loadExchangeRate() {
+  // 優先從 Firebase RTDB 讀取
   try {
-    // 使用動態的 API_BASE_URL
+    const snapshot = await db.ref('exchangeRate').once('value');
+    const data = snapshot.val();
+    if (data && data.rate) {
+      exchangeRateInfo = {
+        rate: data.rate,
+        source: data.source,
+        is_fallback: data.is_fallback,
+        last_updated: data.last_updated || Date.now() / 1000,
+      };
+      updateExchangeRateDisplay();
+      return;
+    }
+  } catch (e) {
+    console.warn("Firebase 匯率載入失敗，嘗試後端 API", e);
+  }
+  // Fallback: 從後端 API 獲取
+  try {
     const resp = await fetch(`${API_BASE_URL}/exchange_rate`);
     if (resp.ok) {
       const data = await resp.json();
-      // 後端回傳 ts，前端使用 last_updated
       exchangeRateInfo = {
         rate: data.rate,
         source: data.source,
@@ -539,17 +570,19 @@ async function loadExchangeRate() {
         last_updated: data.ts || data.last_updated || Date.now() / 1000,
       };
       updateExchangeRateDisplay();
+      return;
     }
   } catch (e) {
-    console.warn("匯率載入失敗，使用備用匯率", e);
-    exchangeRateInfo = {
-      rate: 0.24,
-      source: "fallback",
-      is_fallback: true,
-      last_updated: Date.now() / 1000,
-    };
-    updateExchangeRateDisplay();
+    console.warn("匯率載入失敗（Firebase 與後端 API 均不可用）", e);
   }
+  // 最終 fallback: 備用匯率
+  exchangeRateInfo = {
+    rate: 0.24,
+    source: "fallback",
+    is_fallback: true,
+    last_updated: Date.now() / 1000,
+  };
+  updateExchangeRateDisplay();
 }
 
 // 更新匯率顯示
@@ -733,8 +766,9 @@ window.fetchLatestPrices = async function() {
 
         if (statusData.status === 'done') {
           clearInterval(pollInterval);
-          // 爬蟲完成 → 重新載入價格資料
+          // 爬蟲完成 → 從 Firebase 讀取最新資料
           await loadPrices();
+          await loadExchangeRate();
           if (statusDiv) {
             statusDiv.innerText = `✅ 成功取得 ${statusData.count} 筆市價資料，已更新顯示！`;
           }
@@ -761,8 +795,11 @@ window.fetchLatestPrices = async function() {
     }, 3000);
 
   } catch (error) {
-    console.error("❌ 爬蟲請求失敗：", error);
-    if (statusDiv) statusDiv.innerText = `❌ 取得失敗：${error.message}`;
+    console.error("❌ 爬蟲請求失敗（Server 可能未開啟）：", error);
+    // Server 沒開時，從 Firebase 讀舊資料
+    await loadPrices();
+    await loadExchangeRate();
+    if (statusDiv) statusDiv.innerText = `⚠️ 爬蟲無法觸發，已顯示 Firebase 最新資料`;
     btn.disabled = false;
     updatePriceButtonLabel();
   }
