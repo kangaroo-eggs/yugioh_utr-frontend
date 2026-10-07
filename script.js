@@ -150,7 +150,7 @@ if (typeof firebase !== 'undefined') {
     }
   });
 
-  function updateUserUI(user) {
+  async function updateUserUI(user) {
     const guestDiv = document.getElementById('auth-guest');
     const loggedInDiv = document.getElementById('auth-logged-in');
     const userInfo = document.getElementById('user-info');
@@ -161,6 +161,22 @@ if (typeof firebase !== 'undefined') {
       if (loggedInDiv) loggedInDiv.style.display = 'flex';
       // 登入後關閉面板
       closeAuthPanel();
+
+      // 向後端 API 驗證 RBAC 角色 (AuthZ 檢查)
+      try {
+        const idToken = await user.getIdToken();
+        const meResp = await fetch(`${API_BASE_URL}/auth/me`, {
+          headers: { 'Authorization': `Bearer ${idToken}` }
+        });
+        if (meResp.ok) {
+          const profile = await meResp.json();
+          if (profile.is_admin) {
+            userInfo.innerText = `👑 [管理員] ${user.email || user.uid} 你好 👋`;
+          }
+        }
+      } catch (err) {
+        console.warn("無法驗證管理員身分:", err);
+      }
     } else {
       if (guestDiv) guestDiv.style.display = 'flex';
       if (loggedInDiv) loggedInDiv.style.display = 'none';
@@ -481,13 +497,13 @@ window.toggleAll = function(isOpen) {
 
 
 // --- 7. 呼叫遠端爬蟲 API ---
-// API 基礎 URL（支援 Docker 容器反向代理 /api，或遠端 GitHub Pages 預設）
+// API 基礎 URL（智慧判斷：GitHub Pages、本機 Docker 或雲端負載平衡器 /api）
 const API_BASE_URL = window.API_BASE_URL || (
-  window.location.hostname === 'localhost' ||
-  window.location.hostname === '127.0.0.1' ||
-  window.location.port === '8080'
-    ? '/api'
-    : "https://api.301056.uk"
+  window.location.hostname.includes("github.io")
+    ? "https://api.301056.uk"
+    : (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")
+      ? "http://localhost:8000"
+      : "/api"
 );
 
 // 貨幣與匯率狀態
@@ -732,29 +748,50 @@ window.fetchLatestPrices = async function() {
   const btn = document.getElementById('fetchPriceBtn');
   const statusDiv = document.getElementById('price-status');
 
-  // 1. 要求管理員密碼
-  const userKey = prompt("請輸入管理員密碼以觸發爬蟲：");
-  if (!userKey) return;
+  // 1. 取得登入身分與 JWT ID Token (AuthN)
+  let headers = { 'Content-Type': 'application/json' };
+  let bodyPayload = {};
 
-  // 2. 切換 UI 狀態為載入中
+  if (auth && auth.currentUser) {
+    try {
+      const idToken = await auth.currentUser.getIdToken();
+      headers['Authorization'] = `Bearer ${idToken}`;
+    } catch (e) {
+      console.warn("取得 Firebase ID Token 失敗:", e);
+    }
+  }
+
+  // 2. 如果未登入或未取得 Token，彈出密碼備用選項
+  if (!headers['Authorization']) {
+    const userKey = prompt("您尚未登入。\n請輸入管理員金鑰觸發爬蟲，或先登入管理員帳號：");
+    if (!userKey) return;
+    bodyPayload.password = userKey;
+  }
+
+  // 3. 切換 UI 狀態為載入中
   btn.disabled = true;
   btn.innerText = "⏳ 爬蟲執行中...";
-  if (statusDiv) statusDiv.innerText = "⏳ 正在向日本卡店網站抓取最新價格...";
+  if (statusDiv) statusDiv.innerText = "⏳ 正在驗證身分並排程卡店價格爬蟲...";
 
   let pollInterval = null;
   let pollCount = 0;
   const MAX_POLLS = 100; // 5 分鐘上限（100 × 3 秒）
 
   try {
-    // 3. 啟動背景爬蟲
+    // 4. 啟動背景爬蟲 (帶上 JWT Bearer Token 或備用金鑰)
     const response = await fetch(`${API_BASE_URL}/scrape`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password: userKey }),
+      headers: headers,
+      body: JSON.stringify(bodyPayload),
     });
 
     if (!response.ok) {
       const errData = await response.json().catch(() => ({}));
+      if (response.status === 403) {
+        throw new Error(`🚫 權限不足 (403 Forbidden)：${errData.detail || '您的帳號非管理員，無法執行爬蟲'}`);
+      } else if (response.status === 401) {
+        throw new Error(`🔒 認證失敗 (401 Unauthorized)：${errData.detail || '請先登入管理員帳號'}`);
+      }
       throw new Error(errData.detail || `伺服器回應錯誤: ${response.status}`);
     }
 
