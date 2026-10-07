@@ -1,2 +1,9 @@
 .DS_Store
 DEVELOPMENT_GUIDE.md
+.env
+.env.*
+*.key
+*.pem
+*.json.secret
+*key*.json
+credentials*.json
