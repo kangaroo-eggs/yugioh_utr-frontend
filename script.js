@@ -481,8 +481,14 @@ window.toggleAll = function(isOpen) {
 
 
 // --- 7. 呼叫遠端爬蟲 API ---
-// API 基礎 URL
-const API_BASE_URL = "https://api.301056.uk";
+// API 基礎 URL（支援 Docker 容器反向代理 /api，或遠端 GitHub Pages 預設）
+const API_BASE_URL = window.API_BASE_URL || (
+  window.location.hostname === 'localhost' ||
+  window.location.hostname === '127.0.0.1' ||
+  window.location.port === '8080'
+    ? '/api'
+    : "https://api.301056.uk"
+);
 
 // 貨幣與匯率狀態
 let currentCurrency = "JPY"; // "JPY" 或 "TWD"
